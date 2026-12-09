@@ -1,0 +1,20 @@
+[build]
+  base = "."
+  command = "npm run build:frontend"
+  publish = "project/dist"
+
+# Once your backend is deployed (e.g. Render, Railway, Fly.io, Cloud Run),
+# uncomment the /api/* proxy below and replace YOUR_BACKEND_URL with its origin
+# so auth & CSRF cookies stay same-origin on stegforensics.netlify.app:
+#
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://YOUR_BACKEND_URL/api/:splat"
+#   status = 200
+#   force = true
+
+# SPA fallback for React Router routes (/login, /register, /dashboard, etc.)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

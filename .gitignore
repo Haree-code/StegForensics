@@ -1,0 +1,24 @@
+# Local Netlify folder
+.netlify
+
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts & uploads
+backend/uploads/
+backend/results/
+backend/output_*/
+
+# Logs & editor files
+logs/
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json

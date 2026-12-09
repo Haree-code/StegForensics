@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-forest-950 text-ink antialiased;
+  }
+
+  body {
+    @apply font-sans text-[16px] leading-[1.5];
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-semibold leading-[1.2] tracking-tight;
+  }
+
+  *:focus-visible {
+    @apply outline-none ring-2 ring-lilac-300 ring-offset-2 ring-offset-forest-950;
+  }
+
+  ::selection {
+    @apply bg-lilac-300/30 text-ink;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: theme('colors.forest.950');
+  }
+  ::-webkit-scrollbar-thumb {
+    background: theme('colors.forest.700');
+    border-radius: 6px;
+    border: 2px solid theme('colors.forest.950');
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: theme('colors.forest.600');
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "stegoforensics-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix project test",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix project run build"
+  }
+}
